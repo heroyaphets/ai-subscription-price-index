@@ -2,7 +2,7 @@
 
 > 对比ChatGPT Plus、Claude Pro、Gemini、Cursor等AI账号各区官方订阅低价与汇率差价，聚合全球AI实时资讯、主流大模型参数与API参考价格、Codex重置监控与AI服务目录。
 
-- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-11-29T16:00:49+08:00
+- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-11-30T17:01:52+08:00
 - **权威口径**：所有时间均为 `+08:00`；官价汇率换算仅供参考，以官方结算页为准；大模型 API 参考价来源 OpenRouter / models.dev / Artificial Analysis；Codex 重置监控仅追踪公开信号，非 OpenAI 官方通知。
 - **隐私与安全边界**：本文件仅汇总公开参考数据，绝不包含任何第三方店铺直达外链、货源联系方式、社区私密内容、用户隐私或会员专属 AI 筛选/日报结果。
 - **完整扩展数据文档**：https://aijubox.com/llms-full.txt
@@ -11,14 +11,14 @@
 
 | 产品 | 代表套餐 | 周期 | 最低参考地区 | 渠道 | 原币标价 | 约合 CNY | 约合 USD | 专题链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT | ChatGPT Go | 月付 | 埃及 | 官网直购 | 220 EGP | ¥26.77 | $4.02 | https://aijubox.com/model-prices/official/chatgpt |
-| Claude | Claude Pro | 月付 | 巴基斯坦 | iOS App Store | 4900.00 PKR | ¥117.69 | $17.68 | https://aijubox.com/model-prices/official/claude |
-| Google AI / Gemini | Google AI Plus | 月付 | 玻利维亚 | 官网直购 | 34.99 BOB | ¥19.68 | $2.96 | https://aijubox.com/model-prices/official/gemini |
-| Cursor | Pro | 月付 | 官网未限定地区 | 官网直购 | 20 USD | ¥133.11 | $20.00 | https://aijubox.com/model-prices/official/cursor |
-| Grok | SuperGrok | 月付 | 土耳其 | iOS App Store | 1299.99 TRY | ¥170.59 | $25.63 | https://aijubox.com/model-prices/official/grok |
-| Perplexity - AI Search & Chat | Perplexity Pro | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.86 | $17.56 | https://aijubox.com/model-prices/official/perplexity |
+| ChatGPT | ChatGPT Go | 月付 | 埃及 | 官网直购 | 220 EGP | ¥26.73 | $4.02 | https://aijubox.com/model-prices/official/chatgpt |
+| Claude | Claude Pro | 月付 | 巴基斯坦 | iOS App Store | 4900.00 PKR | ¥117.69 | $17.69 | https://aijubox.com/model-prices/official/claude |
+| Google AI / Gemini | Google AI Plus | 月付 | 玻利维亚 | 官网直购 | 34.99 BOB | ¥19.67 | $2.96 | https://aijubox.com/model-prices/official/gemini |
+| Cursor | Pro | 月付 | 官网未限定地区 | 官网直购 | 20 USD | ¥133.08 | $20.00 | https://aijubox.com/model-prices/official/cursor |
+| Grok | SuperGrok | 月付 | 土耳其 | iOS App Store | 1299.99 TRY | ¥170.52 | $25.63 | https://aijubox.com/model-prices/official/grok |
+| Perplexity - AI Search & Chat | Perplexity Pro | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.84 | $17.56 | https://aijubox.com/model-prices/official/perplexity |
 | Kimi | Andante | 月付 | 中国 | iOS App Store | 49.00 CNY | ¥49.00 | $7.36 | https://aijubox.com/model-prices/official/kimi |
-| Manus - AI Agent & Automation | Manus Basic | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.86 | $17.56 | https://aijubox.com/model-prices/official/manus |
+| Manus - AI Agent & Automation | Manus Basic | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.84 | $17.56 | https://aijubox.com/model-prices/official/manus |
 
 ## 主流大模型 API 参考价格速查（各厂商代表 Top 1 · USD / 1M Tokens）
 
@@ -26,7 +26,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | OpenAI | GPT-6.2 Sol Healthcare | 1M | $2 | $10 | 否 | https://aijubox.com/models/vendor/openai |
 | Anthropic | Claude Fable 5.2 | 1M | $8 | $40 | 否 | https://aijubox.com/models/vendor/anthropic |
-| DeepSeek（深度求索） | DeepSeek V4.1 Flash 1017 | 1M | $0.15 | $0.6 | 是 | https://aijubox.com/models/vendor/deepseek |
+| DeepSeek（深度求索） | DeepSeek V4.1 Flash 1017 | 1M | $0.3 | $1.2 | 是 | https://aijubox.com/models/vendor/deepseek |
 | Google | Gemini 4 Neon | 1M | $3 | $15 | 否 | https://aijubox.com/models/vendor/google |
 | 阿里通义 Qwen | Qwen4 Max | 1M | $1.425 | $4.275 | 否 | https://aijubox.com/models/vendor/qwen |
 | xAI | Grok 4.7 | 500K | $2 | $6 | 否 | https://aijubox.com/models/vendor/x-ai |
@@ -45,7 +45,7 @@
 
 ## 海外 VPS 与云服务器起步价概览（钩子级摘要）
 
-- 收录 204 家商家 / 3920 款在售套餐 / 648 份真机实测（更新：2026-11-29T02:31:03+08:00），详情：https://aijubox.com/vps
+- 收录 204 家商家 / 3920 款在售套餐 / 648 份真机实测（更新：2026-11-30T02:27:17+08:00），详情：https://aijubox.com/vps
 | 代表商家 | 特性 | 覆盖地区 | 折合月均起步参考 |
 | --- | --- | --- | --- |
 | Akamai Cloud (Linode) | 官方云 API | 其他 | $5/月起（约 ¥36.1/月起） |
