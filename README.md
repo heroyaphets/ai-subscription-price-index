@@ -2,7 +2,7 @@
 
 > 对比ChatGPT Plus、Claude Pro、Gemini、Cursor等AI账号各区官方订阅低价与汇率差价，聚合全球AI实时资讯、主流大模型参数与API参考价格、Codex重置监控与AI服务目录。
 
-- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-12-04T09:00:58+08:00
+- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-12-05T16:00:09+08:00
 - **权威口径**：所有时间均为 `+08:00`；官价汇率换算仅供参考，以官方结算页为准；大模型 API 参考价来源 OpenRouter / models.dev / Artificial Analysis；Codex 重置监控仅追踪公开信号，非 OpenAI 官方通知。
 - **隐私与安全边界**：本文件仅汇总公开参考数据，绝不包含任何第三方店铺直达外链、货源联系方式、社区私密内容、用户隐私或会员专属 AI 筛选/日报结果。
 - **完整扩展数据文档**：https://aijubox.com/llms-full.txt
@@ -11,24 +11,24 @@
 
 | 产品 | 代表套餐 | 周期 | 最低参考地区 | 渠道 | 原币标价 | 约合 CNY | 约合 USD | 专题链接 |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT | ChatGPT Go | 月付 | 埃及 | 官网直购 | 220 EGP | ¥27.09 | $4.07 | https://aijubox.com/model-prices/official/chatgpt |
-| Claude | Claude Pro | 月付 | 巴基斯坦 | iOS App Store | 4900.00 PKR | ¥117.78 | $17.70 | https://aijubox.com/model-prices/official/claude |
-| Google AI / Gemini | Google AI Plus | 月付 | 玻利维亚 | 官网直购 | 34.99 BOB | ¥19.45 | $2.92 | https://aijubox.com/model-prices/official/gemini |
-| Cursor | Pro | 月付 | 印度尼西亚 | iOS App Store | 399000 IDR | ¥144.34 | $21.69 | https://aijubox.com/model-prices/official/cursor |
-| Grok | SuperGrok | 月付 | 土耳其 | iOS App Store | 1299.99 TRY | ¥170.08 | $25.55 | https://aijubox.com/model-prices/official/grok |
-| Perplexity - AI Search & Chat | Perplexity Pro | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.74 | $17.54 | https://aijubox.com/model-prices/official/perplexity |
+| ChatGPT | ChatGPT Go | 月付 | 埃及 | 官网直购 | 220 EGP | ¥27.13 | $4.08 | https://aijubox.com/model-prices/official/chatgpt |
+| Claude | Claude Pro | 月付 | 巴基斯坦 | iOS App Store | 4900.00 PKR | ¥117.80 | $17.69 | https://aijubox.com/model-prices/official/claude |
+| Google AI / Gemini | Google AI Plus | 月付 | 玻利维亚 | 官网直购 | 34.99 BOB | ¥19.44 | $2.92 | https://aijubox.com/model-prices/official/gemini |
+| Cursor | Pro | 月付 | 印度尼西亚 | iOS App Store | 399000 IDR | ¥144.38 | $21.69 | https://aijubox.com/model-prices/official/cursor |
+| Grok | SuperGrok | 月付 | 土耳其 | iOS App Store | 1299.99 TRY | ¥169.95 | $25.53 | https://aijubox.com/model-prices/official/grok |
+| Perplexity - AI Search & Chat | Perplexity Pro | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.69 | $17.53 | https://aijubox.com/model-prices/official/perplexity |
 | Kimi | Andante | 月付 | 中国 | iOS App Store | 49.00 CNY | ¥49.00 | $7.36 | https://aijubox.com/model-prices/official/kimi |
-| Manus - AI Agent & Automation | Manus Basic | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.74 | $17.54 | https://aijubox.com/model-prices/official/manus |
+| Manus - AI Agent & Automation | Manus Basic | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥116.69 | $17.53 | https://aijubox.com/model-prices/official/manus |
 
 ## 主流大模型 API 参考价格速查（各厂商代表 Top 1 · USD / 1M Tokens）
 
 | 厂商 | 代表模型 | 上下文 | 输入价 | 输出价 | 开源权重 | 厂商专题 |
 | --- | --- | --- | --- | --- | --- | --- |
 | OpenAI | GPT-6.2 Sol Healthcare | 1M | $2 | $10 | 否 | https://aijubox.com/models/vendor/openai |
-| Anthropic | Claude Fable 5.2 | 1M | $8 | $40 | 否 | https://aijubox.com/models/vendor/anthropic |
+| Anthropic | Claude Mythos 5.2 | 1M | $8 | $40 | 否 | https://aijubox.com/models/vendor/anthropic |
 | DeepSeek（深度求索） | DeepSeek V4.1 Flash 1017 | 1M | $0.02 | $0.2 | 是 | https://aijubox.com/models/vendor/deepseek |
 | Google | Gemini 4 Neon | 1M | $3 | $15 | 否 | https://aijubox.com/models/vendor/google |
-| 阿里通义 Qwen | Qwen4 Max | 1M | $1.425 | $4.275 | 否 | https://aijubox.com/models/vendor/qwen |
+| 阿里通义 Qwen | Qwen4 35B A3B | 1M | $0.06 | $0.36 | 是 | https://aijubox.com/models/vendor/qwen |
 | xAI | Grok 4.7 | 500K | $2 | $6 | 否 | https://aijubox.com/models/vendor/x-ai |
 | Meta Llama | Llama 4 Scout | 1M | $0.1 | $0.3 | 是 | https://aijubox.com/models/vendor/meta-llama |
 | 智谱 GLM | GLM 5.4 | 1M | $1.4 | $4.4 | 否 | https://aijubox.com/models/vendor/z-ai |
@@ -38,7 +38,7 @@
 
 ## Codex 公开重置信号最新状态
 
-- 观测时间（北京时间）：2026-12-04T07:53:19.732958+08:00
+- 观测时间（北京时间）：2026-12-04T13:13:58.952332+08:00
 - 累计已确认重置：39 次（普通 37 / 储备 2）
 - 最近一次确认时间：2026-12-02T12:44:12+08:00；历史平均间隔：278.5 小时
 - 监控页面：https://aijubox.com/codex-reset-monitor
