@@ -2,23 +2,10 @@
 
 > 对比ChatGPT Plus、Claude Pro、Gemini、Cursor等AI账号各区官方订阅低价与汇率差价，聚合全球AI实时资讯、主流大模型参数与API参考价格、Codex重置监控与AI服务目录。
 
-- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-12-17T15:00:50+08:00
+- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-12-18T14:00:42+08:00
 - **权威口径**：所有时间均为 `+08:00`；官价汇率换算仅供参考，以官方结算页为准；大模型 API 参考价来源 OpenRouter / models.dev / Artificial Analysis；Codex 重置监控仅追踪公开信号，非 OpenAI 官方通知。
 - **隐私与安全边界**：本文件仅汇总公开参考数据，绝不包含任何第三方店铺直达外链、货源联系方式、社区私密内容、用户隐私或会员专属 AI 筛选/日报结果。
 - **完整扩展数据文档**：https://aijubox.com/llms-full.txt
-
-## 主流 AI 官方订阅最低价速查（钩子级 Top 1 概览）
-
-| 产品 | 代表套餐 | 周期 | 最低参考地区 | 渠道 | 原币标价 | 约合 CNY | 约合 USD | 专题链接 |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| ChatGPT | ChatGPT Go | 月付 | 埃及 | 官网直购 | 220 EGP | ¥27.12 | $4.05 | https://aijubox.com/model-prices/official/chatgpt |
-| Claude | Claude Pro | 月付 | 巴基斯坦 | iOS App Store | 4900.00 PKR | ¥118.27 | $17.68 | https://aijubox.com/model-prices/official/claude |
-| Google AI / Gemini | Google AI Plus | 月付 | 玻利维亚 | 官网直购 | 34.99 BOB | ¥19.61 | $2.93 | https://aijubox.com/model-prices/official/gemini |
-| Cursor | Pro | 月付 | 印度尼西亚 | iOS App Store | 399000 IDR | ¥144.90 | $21.67 | https://aijubox.com/model-prices/official/cursor |
-| Grok | SuperGrok | 月付 | 土耳其 | iOS App Store | 1299.99 TRY | ¥169.71 | $25.37 | https://aijubox.com/model-prices/official/grok |
-| Perplexity - AI Search & Chat | Perplexity Pro | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥115.99 | $17.34 | https://aijubox.com/model-prices/official/perplexity |
-| Kimi | Andante | 月付 | 中国 | iOS App Store | 49.00 CNY | ¥49.00 | $7.33 | https://aijubox.com/model-prices/official/kimi |
-| Manus - AI Agent & Automation | Manus Basic | 月付 | 加拿大 | iOS App Store | 25.00 CAD | ¥115.99 | $17.34 | https://aijubox.com/model-prices/official/manus |
 
 ## 主流大模型 API 参考价格速查（各厂商代表 Top 1 · USD / 1M Tokens）
 
@@ -32,20 +19,20 @@
 | xAI | Grok 4.7 | 500K | $2 | $6 | 否 | https://aijubox.com/models/vendor/x-ai |
 | Meta Llama | Llama 4 Scout | 1M | $0.1 | $0.3 | 是 | https://aijubox.com/models/vendor/meta-llama |
 | 智谱 GLM | GLM 5.4 | 1M | $1.4 | $4.4 | 否 | https://aijubox.com/models/vendor/z-ai |
-| 月之暗面 Kimi | Kimi K3.1 Pro | 1M | $0.21 | $8.1 | 是 | https://aijubox.com/models/vendor/moonshotai |
+| 月之暗面 Kimi | Kimi K3.1 Pro | 1M | $0.207 | $8.1 | 是 | https://aijubox.com/models/vendor/moonshotai |
 | MiniMax | MiniMax M4 | 1M | $0.8 | $3.1 | 否 | https://aijubox.com/models/vendor/minimax |
 | Mistral AI | Mistral Large 4 | 1M | $0.7 | $2.1 | 是 | https://aijubox.com/models/vendor/mistralai |
 
 ## Codex 公开重置信号最新状态
 
-- 观测时间（北京时间）：2026-12-17T12:25:18.636602+08:00
+- 观测时间（北京时间）：2026-12-18T09:31:02.699656+08:00
 - 累计已确认重置：39 次（普通 37 / 储备 2）
 - 最近一次确认时间：2026-12-02T12:44:12+08:00；历史平均间隔：278.5 小时
 - 监控页面：https://aijubox.com/codex-reset-monitor
 
 ## 海外 VPS 与云服务器起步价概览（钩子级摘要）
 
-- 收录 187 家商家 / 4220 款在售套餐 / 653 份真机实测（更新：2026-12-17T02:37:21+08:00），详情：https://aijubox.com/vps
+- 收录 187 家商家 / 4220 款在售套餐 / 653 份真机实测（更新：2026-12-18T02:38:42+08:00），详情：https://aijubox.com/vps
 | 代表商家 | 特性 | 覆盖地区 | 折合月均起步参考 |
 | --- | --- | --- | --- |
 | Akamai Cloud (Linode) | 官方云 API | 其他 | $5/月起（约 ¥36.1/月起） |
