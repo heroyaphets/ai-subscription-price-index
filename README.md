@@ -2,7 +2,7 @@
 
 > 对比ChatGPT Plus、Claude Pro、Gemini、Cursor等AI账号各区官方订阅低价与汇率差价，聚合全球AI实时资讯、主流大模型参数与API参考价格、Codex重置监控与AI服务目录。
 
-- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-12-19T14:01:52+08:00
+- **数据刷新时间（北京时间 Asia/Shanghai）**：2026-12-20T14:01:09+08:00
 - **权威口径**：所有时间均为 `+08:00`；官价汇率换算仅供参考，以官方结算页为准；大模型 API 参考价来源 OpenRouter / models.dev / Artificial Analysis；Codex 重置监控仅追踪公开信号，非 OpenAI 官方通知。
 - **隐私与安全边界**：本文件仅汇总公开参考数据，绝不包含任何第三方店铺直达外链、货源联系方式、社区私密内容、用户隐私或会员专属 AI 筛选/日报结果。
 - **完整扩展数据文档**：https://aijubox.com/llms-full.txt
@@ -13,7 +13,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | OpenAI | GPT-6.3 Astra Healthcare | 1M | $8 | $40 | 否 | https://aijubox.com/models/vendor/openai |
 | Anthropic | Claude Mythos 5.2 | 1M | $8 | $40 | 否 | https://aijubox.com/models/vendor/anthropic |
-| DeepSeek（深度求索） | DeepSeek V4.1 Flash 1214 | 1M | $0.034 | $0.75 | 是 | https://aijubox.com/models/vendor/deepseek |
+| DeepSeek（深度求索） | DeepSeek V4.1 Flash 1214 | 1M | $0.034 | $0.6 | 是 | https://aijubox.com/models/vendor/deepseek |
 | Google | Gemini Helium | 1M | $1.5 | $7.5 | 否 | https://aijubox.com/models/vendor/google |
 | 阿里通义 Qwen | Qwen4 35B A3B | 1M | $0.02 | $0.15 | 是 | https://aijubox.com/models/vendor/qwen |
 | xAI | Grok 4.7 | 500K | $2 | $6 | 否 | https://aijubox.com/models/vendor/x-ai |
@@ -25,14 +25,14 @@
 
 ## Codex 公开重置信号最新状态
 
-- 观测时间（北京时间）：2026-12-19T13:45:46.915852+08:00
+- 观测时间（北京时间）：2026-12-20T06:30:47.489919+08:00
 - 累计已确认重置：39 次（普通 37 / 储备 2）
 - 最近一次确认时间：2026-12-02T12:44:12+08:00；历史平均间隔：278.5 小时
 - 监控页面：https://aijubox.com/codex-reset-monitor
 
 ## 海外 VPS 与云服务器起步价概览（钩子级摘要）
 
-- 收录 187 家商家 / 4220 款在售套餐 / 653 份真机实测（更新：2026-12-19T02:42:17+08:00），详情：https://aijubox.com/vps
+- 收录 187 家商家 / 4220 款在售套餐 / 653 份真机实测（更新：2026-12-20T02:41:47+08:00），详情：https://aijubox.com/vps
 | 代表商家 | 特性 | 覆盖地区 | 折合月均起步参考 |
 | --- | --- | --- | --- |
 | Akamai Cloud (Linode) | 官方云 API | 其他 | $5/月起（约 ¥36.1/月起） |
